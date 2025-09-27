@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UESAN.Ecommers.API", "UESAN.Ecommers.API.csproj", "{0D0709D9-B197-4AF6-BDB5-88568F10A011}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UESAN.Ecommers.CORE", "..\UESAN.Ecommers.CORE\UESAN.Ecommers.CORE.csproj", "{578A6FAD-D8EF-4760-92F6-CE87435F9C5F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0D0709D9-B197-4AF6-BDB5-88568F10A011}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0D0709D9-B197-4AF6-BDB5-88568F10A011}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0D0709D9-B197-4AF6-BDB5-88568F10A011}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0D0709D9-B197-4AF6-BDB5-88568F10A011}.Release|Any CPU.Build.0 = Release|Any CPU
+		{578A6FAD-D8EF-4760-92F6-CE87435F9C5F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{578A6FAD-D8EF-4760-92F6-CE87435F9C5F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{578A6FAD-D8EF-4760-92F6-CE87435F9C5F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{578A6FAD-D8EF-4760-92F6-CE87435F9C5F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B063BD52-A5B4-487C-8DA5-404231097E40}
+	EndGlobalSection
+EndGlobal
